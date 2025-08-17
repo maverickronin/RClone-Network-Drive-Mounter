@@ -1,0 +1,4 @@
+.vscode/
+*.old
+rclone.exe
+rclone.conf
